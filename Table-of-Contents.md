@@ -1,5 +1,5 @@
 ## Capstone-Analysis for Cyclistic
-#### Table of Contents
+
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;I. Ask
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;II. Prepare
