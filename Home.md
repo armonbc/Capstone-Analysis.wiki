@@ -1,5 +1,5 @@
 ### Overview
-`This sole study for Cyclistic was made to generate answers to the company's problems based on the insights derived from different observations categorized on a yearly basis.`
+`This sole study for Cyclistic was made to generate answers for the company's problems based on the insights derived from different observations categorized on a yearly basis.`
 
 ### Data
 * _Dataset Scope_ : `2022-03-01 to 2023-02-28`
